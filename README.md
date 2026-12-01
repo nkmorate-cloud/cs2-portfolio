@@ -21,3 +21,7 @@ Second quarter stuff
 > [schoolbag.py](q2/schoolbag.py)
 
 > [traveldestination.py](q2/traveldestination.py)
+
+> [scienceclub.py](q2/scienceclub.py)
+
+> [classroomattendance.py](q2/classroomattendance.py)
