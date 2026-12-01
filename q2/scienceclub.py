@@ -1,4 +1,3 @@
-
 print("Science Club Supply Organizer")
 
 supplies = ["Glue", "Scissors", "Paper"]
